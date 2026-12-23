@@ -14,6 +14,12 @@ Hey, I'm David, a software developer from Germany. I enjoy building systems that
 
 My focus is on **reliable backend systems, automation and maintainable architecture**. I care about how software behaves in production: performance, observability, consistency and the edge cases that don't show up in a happy-path demo.
 
+## Experience
+ 
+<img src="./assets/experience.svg" width="100%" alt="Timeline: Visual Basic in 2005, then WinForms, then WPF, and since 2019 professional software development with ASP.NET and SQL Server." />
+ 
+I wrote my first Visual Basic in 2005 and worked my way through the .NET world from there, first WinForms, then WPF. Since 2019 I've been a professional software developer, and most of my work since then has been **ASP.NET and SQL Server**.
+
 ## Engineering focus
 
 | Enterprise software | Infrastructure & automation | Multiplayer systems |
