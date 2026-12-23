@@ -10,7 +10,7 @@
 
 ## About me
 
-Hey, I'm David — a software developer from Germany. I enjoy building systems that solve real operational problems, from enterprise warehouse software to distributed monitoring platforms and multiplayer networking.
+Hey, I'm David, a software developer from Germany. I enjoy building systems that solve real operational problems, from enterprise warehouse software to distributed monitoring platforms and multiplayer networking.
 
 My focus is on **reliable backend systems, automation and maintainable architecture**. I care about how software behaves in production: performance, observability, consistency and the edge cases that don't show up in a happy-path demo.
 
@@ -35,12 +35,6 @@ My focus is on **reliable backend systems, automation and maintainable architect
 ## Public repositories
 
 A selection of game development and multiplayer repositories on my account, including collaborative projects and forks.
-
-| Repository | Description |
-| :--- | :--- |
-| [**GTAVRP-Gamemode**](https://github.com/RoxiiCz/GTAVRP-Gamemode) | GTA V multiplayer roleplay gamemode developed collaboratively. |
-| [**lsvrp-rage-cs**](https://github.com/RoxiiCz/lsvrp-rage-cs) | C# roleplay gamemode using .NET Core, Entity Framework Core and MySQL. |
-| [**GTA-RP**](https://github.com/RoxiiCz/GTA-RP) | Roleplay gamemode repository featuring property, vehicle and other game systems. |
 
 [Browse all public repositories →](https://github.com/RoxiiCz?tab=repositories)
 
