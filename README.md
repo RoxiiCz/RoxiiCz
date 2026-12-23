@@ -3,8 +3,10 @@
 
   **Software Developer · Backend Engineering · DevOps**
 
-  [![GitHub](https://img.shields.io/badge/GitHub-RoxiiCz-0d1117?style=flat-square&logo=github&logoColor=white)](https://github.com/RoxiiCz)
-  ![Location](https://img.shields.io/badge/Based%20in-Germany-176f83?style=flat-square)
+  [![GitHub: RoxiiCz](https://img.shields.io/badge/GitHub-RoxiiCz-4b6b55?style=flat-square&labelColor=2f2a2b&logo=github&logoColor=f6ead2)](https://github.com/RoxiiCz)
+  [![Discord: roxiic](https://img.shields.io/badge/Discord-roxiic-557587?style=flat-square&labelColor=2f2a2b&logo=discord&logoColor=f6ead2)](https://discord.com/users/386624906051190784)
+  [![Fluxer: RoxiiC#6756](https://img.shields.io/badge/Fluxer-RoxiiC%236756-a85f47?style=flat-square&labelColor=2f2a2b&logo=fluxer&logoColor=f6ead2)](https://web.fluxer.app/users/1575593996309241856)
+  ![Based in Germany](https://img.shields.io/badge/Based%20in-Germany-8a5f42?style=flat-square&labelColor=2f2a2b)
 
 </div>
 
