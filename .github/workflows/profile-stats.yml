@@ -1,0 +1,43 @@
+name: Update public profile statistics
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 5 * * *'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/profile-stats.yml'
+      - 'scripts/update_stats.py'
+      - 'tests/**'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-stats
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate generator
+        run: python3 -m unittest discover -s tests -v
+      - name: Generate stats from public repositories
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/update_stats.py --username "$GITHUB_REPOSITORY_OWNER"
+      - name: Commit changed SVG
+        run: |
+          git add assets/github-stats.svg
+          if git diff --cached --quiet; then
+            echo "No profile statistics changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: refresh public profile statistics"
+          git push
